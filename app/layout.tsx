@@ -38,15 +38,7 @@ export const metadata: Metadata = {
   creator: "Dramawale",
   publisher: "Dramawale",
   category: "Education",
-  // Icons \u2014 Google uses these for the favicon/logo in search results
-  icons: {
-    icon: [
-      { url: "/og-image.jpg", type: "image/png", sizes: "512x512" },
-      { url: "/favicon.ico", sizes: "any" },
-    ],
-    apple: [{ url: "/og-image.jpg", sizes: "180x180", type: "image/png" }],
-    shortcut: "/og-image.jpg",
-  },
+  // Icons are served via file conventions: app/favicon.ico, app/icon.png, app/apple-icon.png
   openGraph: {
     title: "Dramawale \u2014 India's Premier Drama Education Platform",
     description:
