@@ -7,13 +7,6 @@ import { Quote, ChevronLeft, ChevronRight, X, Mail, Phone, MapPin, Send } from "
 const TESTIMONIALS = [
   {
     quote:
-      "Dramawale transformed our school's annual day from a forgettable event into a moving theatrical experience. The children discovered confidence we never knew they had.",
-    name: "Priya Sharma",
-    role: "Principal, Delhi Public School, Pune",
-    initial: "P",
-  },
-  {
-    quote:
       "The Certified Drama Educator programme gave me the skills and network to finally make drama a serious subject in my school. I've been placed within weeks of graduating.",
     name: "Arun Mehta",
     role: "CDE Graduate & Drama Teacher, Hyderabad",
