@@ -118,6 +118,12 @@ const organisationSchema = {
     "https://www.youtube.com/@dramawale",
     "https://www.facebook.com/dramawale",
   ],
+  founder: {
+    "@type": "Person",
+    "@id": "https://www.dramawale.com/founder#person",
+    name: "RG Urvaraj Gaikwad",
+    url: "https://www.dramawale.com/founder",
+  },
   foundingDate: "2020",
   areaServed: "India",
   knowsAbout: [

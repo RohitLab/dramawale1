@@ -17,6 +17,7 @@ export const FOOTER_PLATFORM_LINKS = [
   { label: "Scripts Hub", href: "/scripts-hub" },
   { label: "KATHARANG", href: "/katharang" },
   { label: "Shows", href: "/shows" },
+  { label: "Founder", href: "/founder" },
 ];
 
 export const FOOTER_PROGRAM_LINKS = [
