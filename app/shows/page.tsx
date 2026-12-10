@@ -11,7 +11,7 @@ const URL = "https://www.dramawale.com/shows";
 const OG = "https://www.dramawale.com/shows/mahabharat-s2-45.webp";
 
 export const metadata: Metadata = {
-  title: "Our Shows — Mahabharat & Rise Of Maratha | Dramawale",
+  title: "Our Shows — Mahabharat & Rise Of Maratha",
   description:
     "Photo gallery of Dramawale stage productions: Mahabharat and Rise Of Maratha, performed by young actors with live music, stage combat and cinematic set design.",
   alternates: { canonical: URL },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "children theatre Nashik",
   ],
   openGraph: {
-    title: "Our Shows — Mahabharat & Rise Of Maratha | Dramawale",
+    title: "Our Shows — Mahabharat & Rise Of Maratha",
     description: "Photos from Dramawale stage productions: Mahabharat and Rise Of Maratha.",
     url: URL,
     type: "website",
