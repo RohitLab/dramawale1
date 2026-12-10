@@ -4,6 +4,7 @@ import { StatsStrip } from "@/components/sections/StatsStrip";
 import { PillarsSection } from "@/components/sections/PillarsSection";
 import { MissionSection } from "@/components/sections/MissionSection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
+import { ShowsTeaser } from "@/components/sections/ShowsTeaser";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 const BASE_URL = "https://www.dramawale.com";
@@ -54,6 +55,7 @@ export default function HomePage() {
       <HeroSection />
       <StatsStrip />
       <PillarsSection />
+      <ShowsTeaser />
       <MissionSection />
       <TestimonialsSection />
       <CtaBand />

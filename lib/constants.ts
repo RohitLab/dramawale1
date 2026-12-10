@@ -7,6 +7,7 @@ export const NAV_LINKS = [
   { label: "Teacher Training", href: "/teacher-training" },
   { label: "Scripts Hub", href: "/scripts-hub" },
   { label: "KATHARANG", href: "/katharang" },
+  { label: "Shows", href: "/shows" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -15,6 +16,7 @@ export const FOOTER_PLATFORM_LINKS = [
   { label: "Academy", href: "/academy" },
   { label: "Scripts Hub", href: "/scripts-hub" },
   { label: "KATHARANG", href: "/katharang" },
+  { label: "Shows", href: "/shows" },
 ];
 
 export const FOOTER_PROGRAM_LINKS = [
