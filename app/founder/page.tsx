@@ -6,7 +6,7 @@ import { AnimatedSection } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 
 const URL = "https://www.dramawale.com/founder";
-const PHOTO = "https://www.dramawale.com/founder/rg-urvaraj-gaikwad.webp";
+const PHOTO = "https://www.dramawale.com/founder/rg-urvaraj-gaikwad-founder.webp";
 const NAME = "RG Urvaraj Gaikwad";
 const INSTAGRAM = "https://www.instagram.com/hiddenn_kalakar/";
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     description: "Theatre artist, writer, director and drama educator. Founder of The Dramawale.",
     url: URL,
     type: "profile",
-    images: [{ url: PHOTO, width: 800, height: 1000, alt: NAME }],
+    images: [{ url: PHOTO, width: 1200, height: 953, alt: NAME }],
   },
   twitter: {
     card: "summary_large_image",
@@ -110,15 +110,15 @@ export default function FounderPage() {
           style={{ background: "linear-gradient(135deg, #1F2340 0%, #2E3560 45%, #7A1F2B 100%)" }}
         />
         <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-[#E8A33D]/10 blur-3xl" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[2fr_3fr] lg:px-8">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1fr] lg:px-8">
           <AnimatedSection direction="left">
-            <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-3xl border-2 border-[#C9A24B]/50 shadow-2xl">
+            <div className="relative mx-auto aspect-[1200/953] w-full max-w-xl overflow-hidden rounded-3xl border-2 border-[#C9A24B]/50 shadow-2xl">
               <Image
-                src="/founder/rg-urvaraj-gaikwad.webp"
+                src="/founder/rg-urvaraj-gaikwad-founder.webp"
                 alt="RG Urvaraj Gaikwad, founder of The Dramawale"
                 fill
                 priority
-                sizes="(min-width: 1024px) 384px, 90vw"
+                sizes="(min-width: 1024px) 576px, 90vw"
                 className="object-cover"
               />
             </div>
