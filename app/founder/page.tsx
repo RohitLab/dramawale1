@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Quote } from "lucide-react";
+import { ArrowRight, Award, ExternalLink, ImageIcon, Quote } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 
@@ -51,7 +51,20 @@ const personSchema = {
     "Urvaraj",
     "उर्वराज राजेंद्र गायकवाड",
     "उर्वराज गायकवाड",
+    "Uravraj Gaikwad",
+    "Uravraj Rajendra Gaikwad",
   ],
+  award: [
+    "2nd Prize for Direction, 22nd Maharashtra State Children's Drama Competition (2026) — Rama Re",
+    "Yuva Kala Gaurav Puraskar 2021, Arts Beats Foundation, Pune",
+    "Zee Gaurav 2017 nomination — Handabhar Chandanya",
+    "GOSHTARANG Theatre Fellowship 2018–19, QUEST",
+  ],
+  subjectOf: [
+    "https://www.freepressjournal.in/pune/nashik-school-shines-at-state-drama-competition-rama-re-wins-second-place",
+    "https://marathi.abhijeetbharat.com/Encyc/2023/8/1/handabhar-chandane-and-to-rajahans-ek-one-acts-commenting-on-gruesome-reality.html",
+    "https://goshtarang.in/2021/10/28/2018-2019/",
+  ].map((url) => ({ "@type": "NewsArticle", url })),
   givenName: "Urvaraj",
   familyName: "Gaikwad",
   jobTitle: "Founder, The Dramawale",
@@ -72,6 +85,106 @@ const personSchema = {
   },
 };
 
+type Production = {
+  title: string;
+  year: string;
+  role: string;
+  credit: string;
+  highlight?: string;
+  detail: string;
+  image?: string;
+  press?: { label: string; url: string };
+  link?: string;
+};
+
+const PRODUCTIONS: Production[] = [
+  {
+    title: "Mahabharat",
+    year: "2026",
+    role: "Writer & Director",
+    credit: "A Dramawale production",
+    detail: "Wrote and directed this large-scale stage retelling of the epic, performed by young actors.",
+    image: "/shows/mahabharat-s2-45.webp",
+    link: "/shows#mahabharat",
+  },
+  {
+    title: "Rise Of Maratha",
+    year: "2026",
+    role: "Writer & Director",
+    credit: "A Dramawale production",
+    detail: "Wrote and directed this historical stage production on the rise of the Maratha empire.",
+    image: "/shows/rise-of-maratha-01.webp",
+    link: "/shows#rise-of-maratha",
+  },
+  {
+    title: "Rama Re",
+    image: "/founder/rama-re.webp",
+    year: "2026",
+    role: "Director",
+    credit: "22nd Maharashtra State Children's Drama Competition",
+    highlight: "2nd Prize for Direction",
+    detail: "Directed this children's play and won the second prize for direction in the state competition organised by the Government of Maharashtra.",
+    press: {
+      label: "Free Press Journal",
+      url: "https://www.freepressjournal.in/pune/nashik-school-shines-at-state-drama-competition-rama-re-wins-second-place",
+    },
+  },
+  {
+    title: "Handabhar Chandanya",
+    image: "/founder/handabhar-chandanya.webp",
+    year: "2017",
+    role: "Actor",
+    credit: "Written by Datta Patil · Directed by Sachin Shinde",
+    highlight: "Zee Gaurav 2017 nomination",
+    detail: "Performed as one of the nine-member cast of this acclaimed play on drought and water scarcity, staged at Bharat Rang Mahotsav, Delhi.",
+    press: {
+      label: "Abhijeet Bharat (Marathi)",
+      url: "https://marathi.abhijeetbharat.com/Encyc/2023/8/1/handabhar-chandane-and-to-rajahans-ek-one-acts-commenting-on-gruesome-reality.html",
+    },
+  },
+  {
+    title: "GOSHTARANG",
+    image: "/founder/goshtarang-fellowship.webp",
+    year: "2018–19",
+    role: "Theatre Fellow",
+    credit: "QUEST's residential theatre fellowship",
+    highlight: "One of 5 fellows selected from across Maharashtra",
+    detail: "Performed children's literature as theatre in rural and tribal schools across Maharashtra for a year.",
+    press: { label: "Goshtarang Alumni", url: "https://goshtarang.in/2021/10/28/2018-2019/" },
+  },
+  {
+    title: "Yuva Kala Gaurav",
+    image: "/founder/yuva-kala-gaurav-2021.webp",
+    year: "2021",
+    role: "Award",
+    credit: "Arts Beats Foundation, Pune · State-level award",
+    highlight: "Yuva Kala Gaurav Puraskar 2021",
+    detail: "Honoured with the state-level Yuva Kala Gaurav award for his work in theatre.",
+    press: { label: "Goshtarang Alumni", url: "https://goshtarang.in/2021/10/28/2018-2019/" },
+  },
+];
+
+const PRESS = [
+  {
+    outlet: "Goshtarang (QUEST) — Alumni",
+    title: "Goshtarang Fellows 2018–2019: Urvaraj Gaikwad",
+    date: "2018–19",
+    url: "https://goshtarang.in/2021/10/28/2018-2019/",
+  },
+  {
+    outlet: "Free Press Journal",
+    title: "Nashik School Shines At State Drama Competition; 'Rama Re' Wins Second Place",
+    date: "Feb 2026",
+    url: "https://www.freepressjournal.in/pune/nashik-school-shines-at-state-drama-competition-rama-re-wins-second-place",
+  },
+  {
+    outlet: "Abhijeet Bharat (Marathi)",
+    title: "भीषण वास्तवावर भाष्य करणारे 'हंडाभर चांदण्या' आणि 'तो राजहंस एक'",
+    date: "Aug 2023",
+    url: "https://marathi.abhijeetbharat.com/Encyc/2023/8/1/handabhar-chandane-and-to-rajahans-ek-one-acts-commenting-on-gruesome-reality.html",
+  },
+];
+
 const JOURNEY = [
   {
     year: "Childhood",
@@ -86,8 +199,20 @@ const JOURNEY = [
     text: "Joined the Theatre & Drama programme at K. K. Wagh College of Performing Arts, Nashik.",
   },
   {
-    year: "2018",
-    text: "Selected for the one-year GOSHTARANG residential theatre fellowship.",
+    year: "2017",
+    text: "Nominated for Zee Gaurav 2017 for Handabhar Chandanya (dir. Sachin Shinde).",
+  },
+  {
+    year: "2018–19",
+    text: "Selected as one of five GOSHTARANG theatre fellows from across Maharashtra.",
+  },
+  {
+    year: "2021",
+    text: "Received the state-level Yuva Kala Gaurav award from Arts Beats Foundation, Pune.",
+  },
+  {
+    year: "2026",
+    text: "Won 2nd Prize for Direction for Rama Re at the 22nd Maharashtra State Children's Drama Competition.",
   },
   {
     year: "2026",
@@ -175,7 +300,9 @@ export default function FounderPage() {
               Neha Chocksy.
             </p>
             <p className="mb-10 leading-relaxed text-[#4A4A4A]">
-              In 2018, he was selected for the one-year GOSHTARANG residential theatre fellowship.
+              In 2017, he was nominated for Zee Gaurav for Handabhar Chandanya. In 2018–19, he was
+              one of five young theatre artists selected from across Maharashtra for the GOSHTARANG
+              residential theatre fellowship, and in 2021 he received the Yuva Kala Gaurav award.
             </p>
 
             <h2 className="mb-5 font-display text-3xl font-bold text-[#7A1F2B] sm:text-4xl">
@@ -207,7 +334,7 @@ export default function FounderPage() {
           <AnimatedSection direction="right">
             <ol className="relative space-y-8 border-l-2 border-[#C9A24B]/50 pl-8">
               {JOURNEY.map((step) => (
-                <li key={step.year} className="relative">
+                <li key={step.text} className="relative">
                   <span className="absolute -left-[41px] top-1 h-4 w-4 rounded-full border-2 border-[#FBF6EE] bg-[#E8A33D]" />
                   <p className="font-display text-xl font-bold text-[#7A1F2B]">{step.year}</p>
                   <p className="text-[#4A4A4A]">{step.text}</p>
@@ -223,6 +350,112 @@ export default function FounderPage() {
                 className="object-cover"
               />
             </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
+      {/* Recognition */}
+      <section className="bg-[#1F2340] py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <AnimatedSection className="mb-12 text-center">
+            <p className="mb-3 text-sm font-bold uppercase tracking-widest text-[#E8A33D]">
+              On Stage &amp; Recognition
+            </p>
+            <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
+              Productions &amp; My Role
+            </h2>
+          </AnimatedSection>
+          <div className="space-y-10">
+            {PRODUCTIONS.map((item, i) => (
+              <AnimatedSection key={item.title} delay={0.05}>
+                <article
+                  className={`grid items-center gap-8 overflow-hidden rounded-3xl border border-[#C9A24B]/25 bg-white/5 p-5 sm:p-7 md:grid-cols-2 ${
+                    i % 2 === 1 ? "md:[&>*:first-child]:order-2" : ""
+                  }`}
+                >
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#2E3560]">
+                    {item.image ? (
+                      <Image
+                        src={item.image}
+                        alt={`${item.title} — ${item.role}, RG Urvaraj Gaikwad`}
+                        fill
+                        sizes="(min-width: 768px) 45vw, 90vw"
+                        className="object-cover"
+                      />
+                    ) : (
+                      <div className="flex h-full flex-col items-center justify-center gap-2 border-2 border-dashed border-[#C9A24B]/40 text-center">
+                        <ImageIcon className="h-10 w-10 text-[#C9A24B]/60" />
+                        <p className="font-display text-2xl font-bold text-white/80">{item.title}</p>
+                        <p className="text-xs uppercase tracking-widest text-white/40">Poster / photo here</p>
+                      </div>
+                    )}
+                  </div>
+                  <div>
+                    <div className="mb-3 flex flex-wrap items-center gap-3">
+                      <span className="rounded-full bg-[#E8A33D] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#1F2340]">
+                        {item.role}
+                      </span>
+                      <span className="font-display text-lg font-bold text-[#C9A24B]">{item.year}</span>
+                    </div>
+                    <h3 className="mb-1 font-display text-3xl font-bold text-white">{item.title}</h3>
+                    <p className="mb-4 font-semibold text-[#F4C5A0]">{item.credit}</p>
+                    {item.highlight && (
+                      <p className="mb-4 inline-flex items-center gap-2 rounded-lg bg-white/10 px-3 py-1.5 text-sm font-bold text-[#E8A33D]">
+                        <Award className="h-4 w-4" />
+                        {item.highlight}
+                      </p>
+                    )}
+                    <p className="mb-5 leading-relaxed text-white/75">
+                      <span className="font-semibold text-white">What I did: </span>
+                      {item.detail}
+                    </p>
+                    <div className="flex flex-wrap gap-4 text-sm font-semibold">
+                      {item.link && (
+                        <Link href={item.link} className="inline-flex items-center gap-1.5 text-[#E8A33D] hover:underline">
+                          See photos <ArrowRight className="h-4 w-4" />
+                        </Link>
+                      )}
+                      {item.press && (
+                        <a
+                          href={item.press.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-[#E8A33D] hover:underline"
+                        >
+                          Read in {item.press.label} <ExternalLink className="h-4 w-4" />
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </article>
+              </AnimatedSection>
+            ))}
+          </div>
+
+          <AnimatedSection className="mt-16">
+            <h3 className="mb-6 text-center text-sm font-bold uppercase tracking-widest text-[#E8A33D]">
+              In the Press
+            </h3>
+            <ul className="mx-auto grid max-w-4xl gap-4">
+              {PRESS.map((p) => (
+                <li key={p.url}>
+                  <a
+                    href={p.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-between gap-4 rounded-xl border border-white/10 bg-white/5 px-6 py-4 transition hover:border-[#E8A33D]/50"
+                  >
+                    <div>
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#C9A24B]">
+                        {p.outlet} · {p.date}
+                      </p>
+                      <p className="font-semibold text-white">{p.title}</p>
+                    </div>
+                    <ExternalLink className="h-5 w-5 shrink-0 text-white/50 transition group-hover:text-[#E8A33D]" />
+                  </a>
+                </li>
+              ))}
+            </ul>
           </AnimatedSection>
         </div>
       </section>

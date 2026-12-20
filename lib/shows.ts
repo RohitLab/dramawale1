@@ -5,11 +5,31 @@ export interface ShowPhoto {
   alt: string;
 }
 
+export interface PerformanceRecord {
+  /** ISO date-time with IST offset, used for schema.org Event */
+  startDate: string;
+  dateLabel: string;
+  timeLabel: string;
+  venue: string;
+  city: string;
+  event: string;
+  organiser: string;
+  students: string;
+  grades: string;
+  audience: string;
+  duration: string;
+  durationISO: string;
+  preparation: string;
+  chiefGuests?: string[];
+  videoId?: string;
+}
+
 export interface Show {
   slug: string;
   title: string;
   tagline: string;
   description: string;
+  record: PerformanceRecord;
   photos: ShowPhoto[];
 }
 
@@ -23,6 +43,23 @@ const p = (file: string, width: number, height: number, alt: string): ShowPhoto 
 export const SHOWS: Show[] = [
   {
     slug: "mahabharat",
+    record: {
+      startDate: "2026-11-29T17:00:00+05:30",
+      dateLabel: "29 November 2026",
+      timeLabel: "5:00 PM",
+      venue: "DPS Nashik Ground, Delhi Public School",
+      city: "Nashik, Maharashtra",
+      event: "Naadrup & Katha Festival",
+      organiser: "Delhi Public School, Nashik",
+      students: "50+ students",
+      grades: "Grade 2 and Grades 6–8",
+      audience: "Approx. 500",
+      duration: "90 minutes",
+      durationISO: "PT90M",
+      preparation: "Two months of training and rehearsals",
+      chiefGuests: ["Gautam Rajgharia", "Shantanu Nandan Herlekar"],
+      videoId: "hWt78PGaQ10",
+    },
     title: "Mahabharat",
     tagline: "An epic, staged by young actors",
     description:
@@ -53,6 +90,21 @@ export const SHOWS: Show[] = [
   },
   {
     slug: "rise-of-maratha",
+    record: {
+      startDate: "2026-11-28T17:00:00+05:30",
+      dateLabel: "28 November 2026",
+      timeLabel: "5:00 PM",
+      venue: "DPS Nashik Ground, Delhi Public School",
+      city: "Nashik, Maharashtra",
+      event: "Naadrup & Katha Festival",
+      organiser: "Delhi Public School, Nashik",
+      students: "50+ students",
+      grades: "Grade 1 and Grades 3–5",
+      audience: "Approx. 500",
+      duration: "90 minutes",
+      durationISO: "PT90M",
+      preparation: "Two months of training and rehearsals",
+    },
     title: "Rise Of Maratha",
     tagline: "The story of Swarajya",
     description:

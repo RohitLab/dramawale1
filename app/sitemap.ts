@@ -44,13 +44,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/shows`,
-      lastModified: new Date("2026-12-10"),
+      lastModified: new Date("2026-12-21"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/founder`,
-      lastModified: new Date("2026-12-10"),
+      lastModified: new Date("2026-12-21"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
