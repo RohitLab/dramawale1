@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { SeeOurWorkButton } from "@/components/sections/SeeOurWorkButton";
 import { ArrowRight } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
@@ -35,6 +36,9 @@ export function ShowsTeaser() {
   return (
     <section className="bg-[#1F2340] py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mb-16">
+          <SeeOurWorkButton />
+        </div>
         <AnimatedSection className="mb-12 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="mb-3 text-sm font-bold uppercase tracking-widest text-[#E8A33D]">

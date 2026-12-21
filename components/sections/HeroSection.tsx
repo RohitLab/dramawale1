@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SeeOurWorkButton } from "@/components/sections/SeeOurWorkButton";
 
 /** Curtain panel — pure CSS transform so no layout shift */
 function CurtainPanel({ side }: { side: "left" | "right" }) {
@@ -131,11 +132,21 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 1.9 }}
-            className="mx-auto max-w-2xl text-lg sm:text-xl text-white/80 leading-relaxed mb-10 drop-shadow"
+            className="mx-auto max-w-2xl text-lg sm:text-xl text-white/80 leading-relaxed mb-8 drop-shadow"
           >
             We train actors, teachers and children on real stages — through workshops,
             rehearsals and full productions. Here, you learn theatre by doing it.
           </motion.p>
+
+          {/* See Our Work — spotlight button */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6, delay: 2.0 }}
+            className="mb-8"
+          >
+            <SeeOurWorkButton />
+          </motion.div>
 
           {/* CTAs */}
           <motion.div

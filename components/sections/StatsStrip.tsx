@@ -4,6 +4,7 @@ import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { SeeOurWorkButton } from "@/components/sections/SeeOurWorkButton";
 
 interface StatItem {
   numericValue: number;
@@ -170,6 +171,10 @@ export function StatsStrip() {
           >
             Meet the Founder →
           </Link>
+        </div>
+
+        <div className="mt-10">
+          <SeeOurWorkButton />
         </div>
       </div>
     </section>
