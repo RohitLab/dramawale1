@@ -8,11 +8,11 @@ const BASE_URL = "https://www.dramawale.com";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Dramawale \u2014 India's Premier Drama Education Platform",
+    default: "The Dramawale Centre For Performing Arts and Culture | Theatre & Acting, Nashik",
     template: "%s | Dramawale",
   },
   description:
-    "Dramawale empowers students, trains educators, and transforms schools through certified drama and theatre education programs. NEP-aligned, trusted by 100+ schools across India. Based in Nashik, Maharashtra.",
+    "The Dramawale Centre For Performing Arts and Culture, Nashik: acting courses, theatre workshops, school drama productions and storytelling programmes. Founded by RG Urvaraj Gaikwad.",
   keywords: [
     "dramawale",
     "drama wale",
@@ -33,6 +33,8 @@ export const metadata: Metadata = {
     "drama education platform",
     "best drama school India",
     "dramawale.com",
+    "The Dramawale Centre For Performing Arts and Culture",
+    "Dramawale Centre Nashik",
   ],
   authors: [{ name: "Dramawale", url: BASE_URL }],
   creator: "Dramawale",
@@ -40,9 +42,9 @@ export const metadata: Metadata = {
   category: "Education",
   // Icons are served via file conventions: app/favicon.ico, app/icon.png, app/apple-icon.png
   openGraph: {
-    title: "Dramawale \u2014 India's Premier Drama Education Platform",
+    title: "The Dramawale Centre For Performing Arts and Culture",
     description:
-      "Certified drama education for schools, students, and educators across India. NEP-aligned programmes, trusted by 100+ schools.",
+      "The Dramawale Centre For Performing Arts and Culture, Nashik: acting courses, theatre workshops, school drama productions and storytelling programmes. Founded by RG Urvaraj Gaikwad.",
     url: BASE_URL,
     siteName: "Dramawale",
     locale: "en_IN",
@@ -52,13 +54,13 @@ export const metadata: Metadata = {
         url: `${BASE_URL}/og-image.jpg`,
         width: 1200,
         height: 630,
-        alt: "Dramawale \u2014 India's Premier Drama Education Platform",
+        alt: "The Dramawale Centre For Performing Arts and Culture — logo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dramawale \u2014 India's Premier Drama Education Platform",
+    title: "The Dramawale Centre For Performing Arts and Culture",
     description:
       "Certified drama education for schools, students, and educators across India.",
     site: "@dramawale",
@@ -66,7 +68,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: `${BASE_URL}/og-image.jpg`,
-        alt: "Dramawale \u2014 India's Premier Drama Education Platform",
+        alt: "The Dramawale Centre For Performing Arts and Culture — logo",
       },
     ],
   },
@@ -93,13 +95,13 @@ export const metadata: Metadata = {
 const organisationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Dramawale",
-  alternateName: ["dramawale", "drama wale", "Dramawale India", "Dramawale Drama Education"],
+  name: "The Dramawale Centre For Performing Arts and Culture",
+  alternateName: ["The Dramawale", "Dramawale", "dramawale", "drama wale", "The Dramawale Centre"],
   url: BASE_URL,
   logo: `${BASE_URL}/logo.png`,
   image: `${BASE_URL}/og-image.jpg`,
   description:
-    "Dramawale is India's premier drama education platform offering certified acting courses, school drama services, teacher training, and social impact programmes. NEP-aligned, based in Nashik, Maharashtra.",
+    "The Dramawale Centre For Performing Arts and Culture, Nashik: acting courses, theatre workshops, school drama productions and storytelling programmes. Founded by RG Urvaraj Gaikwad.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Nashik",
