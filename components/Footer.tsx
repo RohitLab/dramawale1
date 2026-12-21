@@ -23,17 +23,20 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-2.5 mb-5 group">
-              <div className="relative w-10 h-10 flex-shrink-0">
+              <div className="relative w-12 h-12 flex-shrink-0">
                 <Image
-                  src="/logo-mask-v2.png"
-                  alt="Dramawale logo"
+                  src="/logo-centre-192.png"
+                  alt="The Dramawale Centre For Performing Arts and Culture — logo"
                   fill
                   className="object-contain"
-                  sizes="40px"
+                  sizes="48px"
                 />
               </div>
-              <span className="font-display font-bold text-white text-xl group-hover:text-[#E8A33D] transition-colors">
-                Dramawale
+              <span className="flex flex-col leading-none">
+                <span className="font-display font-bold text-white text-xl group-hover:text-[#E8A33D] transition-colors">
+                  The Dramawale
+                </span>
+                <span className="mt-1 font-display text-xs text-white">Centre For Performing Arts and Culture</span>
               </span>
             </Link>
             <p className="text-sm text-white/55 leading-relaxed mb-4">
