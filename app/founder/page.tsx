@@ -57,6 +57,7 @@ const personSchema = {
   award: [
     "2nd Prize for Direction, 22nd Maharashtra State Children's Drama Competition (2026) — Rama Re",
     "Yuva Kala Gaurav Puraskar 2021, Arts Beats Foundation, Pune",
+    "Top 20 in India, RANGMANCHAM Nukkad Natak Competition 2026, DPS Gandhinagar — Main Thik Hu… (director)",
     "Zee Gaurav 2017 nomination — Handabhar Chandanya",
     "GOSHTARANG Theatre Fellowship 2018–19, QUEST",
   ],
@@ -115,6 +116,15 @@ const PRODUCTIONS: Production[] = [
     detail: "Wrote and directed this historical stage production on the rise of the Maratha empire.",
     image: "/shows/rise-of-maratha-01.webp",
     link: "/shows#rise-of-maratha",
+  },
+  {
+    title: "Main Thik Hu…",
+    image: "/founder/main-thik-hu-rangmancham-2026.webp",
+    year: "2026",
+    role: "Director",
+    credit: "RANGMANCHAM Nukkad Natak Competition · DPS Gandhinagar, Gujarat · 29 August 2026",
+    highlight: "Selected in the top 20 from across India",
+    detail: "Directed this nukkad natak (street play), selected among the top 20 teams from across India at the RANGMANCHAM competition. Production support: The Dramawale Centre For Performing Arts and Culture.",
   },
   {
     title: "Rama Re",
@@ -213,6 +223,10 @@ const JOURNEY = [
   {
     year: "2026",
     text: "Won 2nd Prize for Direction for Rama Re at the 22nd Maharashtra State Children's Drama Competition.",
+  },
+  {
+    year: "2026",
+    text: "Directed the nukkad natak Main Thik Hu…, selected in the top 20 from across India at RANGMANCHAM, DPS Gandhinagar (29 Aug).",
   },
   {
     year: "2026",
@@ -406,7 +420,6 @@ export default function FounderPage() {
                       </p>
                     )}
                     <p className="mb-5 leading-relaxed text-white/75">
-                      <span className="font-semibold text-white">What I did: </span>
                       {item.detail}
                     </p>
                     <div className="flex flex-wrap gap-4 text-sm font-semibold">
