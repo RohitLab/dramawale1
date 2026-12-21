@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Award, ExternalLink, ImageIcon, Quote } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
+import { YouTubeFacade } from "@/components/media/YouTubeFacade";
 import { Button } from "@/components/ui/button";
 
 const URL = "https://www.dramawale.com/founder";
@@ -94,6 +95,7 @@ type Production = {
   highlight?: string;
   detail: string;
   image?: string;
+  video?: { id: string; cover: string; title: string };
   press?: { label: string; url: string };
   link?: string;
 };
@@ -155,6 +157,11 @@ const PRODUCTIONS: Production[] = [
   {
     title: "GOSHTARANG",
     image: "/founder/goshtarang-fellowship.webp",
+    video: {
+      id: "wOeAg9Rejqw",
+      cover: "/founder/goshtarang-2018-19-video-cover.webp",
+      title: "QUEST Goshtarang 2019 Felicitation Programme",
+    },
     year: "2018–19",
     role: "Theatre Fellow",
     credit: "QUEST's residential theatre fellowship",
@@ -387,8 +394,10 @@ export default function FounderPage() {
                     i % 2 === 1 ? "md:[&>*:first-child]:order-2" : ""
                   }`}
                 >
-                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#2E3560]">
-                    {item.image ? (
+                  <div className={`relative w-full overflow-hidden rounded-2xl bg-[#2E3560] ${item.video ? "aspect-video" : "aspect-[4/3]"}`}>
+                    {item.video ? (
+                      <YouTubeFacade videoId={item.video.id} cover={item.video.cover} title={item.video.title} />
+                    ) : item.image ? (
                       <Image
                         src={item.image}
                         alt={`${item.title} — ${item.role}, RG Urvaraj Gaikwad`}
