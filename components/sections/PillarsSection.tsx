@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { GraduationCap, Drama, Handshake, Heart, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -12,6 +13,7 @@ const PILLARS = [
     description:
       "Three progressive levels of acting and drama training — Foundations, Advanced Acting, and Actor's Siddhi — plus the Certified Drama Educator programme for teachers.",
     href: "/academy",
+    image: "/pillars/academy-certification-photo.webp",
     tag: "Learn",
   },
   {
@@ -21,6 +23,7 @@ const PILLARS = [
     description:
       "Full-length productions like Mahabharat, Rise Of Maratha and Main Thik Hu…, written and directed by our founder and performed by students on real stages.",
     href: "/shows",
+    image: "/pillars/stage-productions-photo-v2.webp",
     tag: "Watch",
   },
   {
@@ -30,6 +33,7 @@ const PILLARS = [
     description:
       "We collaborate with schools, festivals and artists — annual productions, drama clubs, workshops, nukkad natak festivals and competitions, and long-term drama programmes led by trained educators.",
     href: "/school-services",
+    image: "/pillars/collaborations-photo.webp",
     tag: "For Schools, Festivals & Artists",
   },
   {
@@ -39,6 +43,7 @@ const PILLARS = [
     description:
       "A fellowship programme dedicated to bringing theatre and storytelling to underprivileged and tribal children, using drama as a tool for healing and empowerment.",
     href: "/katharang",
+    image: "/pillars/katharang-photo-v2.webp",
     tag: "Social Impact",
   },
 ];
@@ -85,7 +90,17 @@ export function PillarsSection() {
                 transition={{ duration: 0.6, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
               >
                 <Link href={pillar.href} className="group block h-full">
-                  <div className="stage-card h-full p-8 relative overflow-hidden">
+                  <div className="stage-card h-full relative overflow-hidden">
+                    <div className="relative aspect-[8/5] overflow-hidden border-b border-[#E2D4B8]">
+                      <Image
+                        src={pillar.image}
+                        alt={pillar.title}
+                        fill
+                        sizes="(min-width: 640px) 50vw, 100vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                    </div>
+                    <div className="p-8">
                     {/* Gold corner accent */}
                     <div className="absolute top-0 right-0 w-16 h-16 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <div className="absolute top-0 right-0 w-full h-full"
@@ -120,6 +135,7 @@ export function PillarsSection() {
                     <div className="flex items-center gap-1.5 text-[#7A1F2B] text-sm font-semibold">
                       Learn more
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                    </div>
                     </div>
                   </div>
                 </Link>

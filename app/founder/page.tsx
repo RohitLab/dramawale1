@@ -59,7 +59,7 @@ const personSchema = {
     "2nd Prize for Direction, 22nd Maharashtra State Children's Drama Competition (2026) — Rama Re",
     "Yuva Kala Gaurav Puraskar 2021, Arts Beats Foundation, Pune",
     "Top 20 in India, RANGMANCHAM Nukkad Natak Competition 2026, DPS Gandhinagar — Main Thik Hu… (director)",
-    "Zee Gaurav 2017 nomination — Handabhar Chandanya",
+    "Zee Gaurav 2017 nomination — Handabhar Chandanya (actor & set design)",
     "GOSHTARANG Theatre Fellowship 2018–19, QUEST",
   ],
   subjectOf: [
@@ -143,15 +143,15 @@ const PRODUCTIONS: Production[] = [
   },
   {
     title: "Handabhar Chandanya",
-    image: "/founder/handabhar-chandanya.webp",
+    image: "/founder/handabhar-chandanya-v2.webp",
     year: "2017",
-    role: "Actor",
+    role: "Actor & Set Design",
     credit: "Written by Datta Patil · Directed by Sachin Shinde",
     highlight: "Zee Gaurav 2017 nomination",
-    detail: "Performed as one of the nine-member cast of this acclaimed play on drought and water scarcity, staged at Bharat Rang Mahotsav, Delhi.",
+    detail: "Acted in, and designed the set (नेपथ्य) for, this acclaimed play on drought and water scarcity — staged at Bharat Rang Mahotsav, Delhi. Its script is part of the BA Marathi syllabus at Savitribai Phule Pune University.",
     press: {
-      label: "Abhijeet Bharat (Marathi)",
-      url: "https://marathi.abhijeetbharat.com/Encyc/2023/8/1/handabhar-chandane-and-to-rajahans-ek-one-acts-commenting-on-gruesome-reality.html",
+      label: "Mahanagar (Marathi)",
+      url: "https://www.mymahanagar.com/maharashtra/nashik/handabhar-chandnya-in-ba-syllabus/101520/",
     },
   },
   {
@@ -182,6 +182,12 @@ const PRODUCTIONS: Production[] = [
 ];
 
 const PRESS = [
+  {
+    outlet: "Mahanagar (Marathi)",
+    title: "'हंडाभर चांदण्या' बीए अभ्यासक्रमात — Savitribai Phule Pune University",
+    date: "2019",
+    url: "https://www.mymahanagar.com/maharashtra/nashik/handabhar-chandnya-in-ba-syllabus/101520/",
+  },
   {
     outlet: "Goshtarang (QUEST) — Alumni",
     title: "Goshtarang Fellows 2018–2019: Urvaraj Gaikwad",
