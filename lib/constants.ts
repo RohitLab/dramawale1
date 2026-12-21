@@ -3,8 +3,7 @@
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Academy", href: "/academy" },
-  { label: "School Services", href: "/school-services" },
-  { label: "Teacher Training", href: "/teacher-training" },
+  { label: "Collaborate", href: "/school-services" },
   { label: "Scripts Hub", href: "/scripts-hub" },
   { label: "KATHARANG", href: "/katharang" },
   { label: "Shows", href: "/shows" },
@@ -22,7 +21,7 @@ export const FOOTER_PLATFORM_LINKS = [
 
 export const FOOTER_PROGRAM_LINKS = [
   { label: "Certification Courses", href: "/academy" },
-  { label: "School Services", href: "/school-services" },
+  { label: "Collaborate", href: "/school-services" },
   { label: "Teacher Training", href: "/teacher-training" },
   { label: "Drama Competitions", href: "/school-services#competitions" },
 ];

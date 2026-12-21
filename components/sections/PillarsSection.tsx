@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { GraduationCap, School, Users, Heart, ArrowRight } from "lucide-react";
+import { GraduationCap, Drama, Handshake, Heart, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
 const PILLARS = [
@@ -10,27 +10,27 @@ const PILLARS = [
     icon: GraduationCap,
     title: "Academy & Certification",
     description:
-      "Three progressive levels of acting and drama training — Foundations, Advanced Acting, and Actor's Siddhi — designed to build world-class performers and confident communicators.",
+      "Three progressive levels of acting and drama training — Foundations, Advanced Acting, and Actor's Siddhi — plus the Certified Drama Educator programme for teachers.",
     href: "/academy",
-    tag: "For Students",
+    tag: "Learn",
   },
   {
     number: "02",
-    icon: School,
-    title: "School Partnerships & Competitions",
+    icon: Drama,
+    title: "Stage Productions",
     description:
-      "Drama consultancy, event management, Nukkad Natak festivals, and Mime Competitions that bring performing arts into the heart of school culture.",
-    href: "/school-services",
-    tag: "For Schools",
+      "Full-length productions like Mahabharat, Rise Of Maratha and Main Thik Hu…, written and directed by our founder and performed by students on real stages.",
+    href: "/shows",
+    tag: "Watch",
   },
   {
     number: "03",
-    icon: Users,
-    title: "Educator Recruitment",
+    icon: Handshake,
+    title: "Collaborations",
     description:
-      "We connect schools with our network of certified drama educators — trained, vetted professionals ready to lead impactful drama programmes.",
+      "We collaborate with schools, festivals and artists — annual productions, drama clubs, workshops, nukkad natak festivals and competitions, and long-term drama programmes led by trained educators.",
     href: "/school-services",
-    tag: "For Institutions",
+    tag: "For Schools, Festivals & Artists",
   },
   {
     number: "04",

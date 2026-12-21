@@ -160,16 +160,18 @@ export function HeroSection() {
               size="lg"
               className="border-2 border-white/60 text-white bg-transparent hover:bg-white/10 rounded-full backdrop-blur-sm transition-all"
             >
-              <Link href="/school-services">Hire Drama Teachers for Schools</Link>
+              <Link href="/school-services">Collaborate With Us</Link>
             </Button>
           </motion.div>
+
+          <p className="mt-3 text-sm text-white/60">For schools, festivals and artists</p>
 
           {/* Trust badges */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 2.2 }}
-            className="flex items-center justify-center gap-3 mt-10 flex-wrap"
+            className="flex items-center justify-center gap-3 mt-8 flex-wrap"
           >
             {["Theatre Performance", "Competitions Participations", "3 Certifications"].map((badge) => (
               <span
