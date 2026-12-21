@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { CheckCircle2, ArrowRight, Star, Zap, Crown } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
@@ -105,6 +106,7 @@ const LEVELS = [
   {
     icon: Star,
     level: "Level 01",
+    certificate: "/certificates/level-1-foundation-certificate.webp",
     name: "Foundations of Drama",
     tagline: "Where Every Journey Begins",
     duration: "3 Months",
@@ -124,6 +126,7 @@ const LEVELS = [
   {
     icon: Zap,
     level: "Level 02",
+    certificate: "/certificates/level-2-advanced-acting-certificate.webp",
     name: "Advanced Acting",
     tagline: "Deepen Your Craft",
     duration: "6 Months",
@@ -143,6 +146,7 @@ const LEVELS = [
   {
     icon: Crown,
     level: "Level 03",
+    certificate: "/certificates/level-3-actors-siddhi-certificate.webp",
     name: "Actor's Siddhi",
     tagline: "Mastery & Mentorship",
     duration: "12 Months",
@@ -197,30 +201,35 @@ export default function AcademyPage() {
                 <AnimatedSection key={level.level} delay={i * 0.1}>
                   <div className="bg-white rounded-2xl border border-[#E2D8CC] overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                     <div className="grid lg:grid-cols-5 gap-0">
-                      <div className="lg:col-span-2 p-8 lg:p-10 flex flex-col justify-between" style={{ backgroundColor: level.color }}>
-                        <div>
-                          <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center mb-4">
-                            <Icon className="w-6 h-6 text-white" />
-                          </div>
-                          <p className="text-white/70 text-xs font-semibold uppercase tracking-widest mb-1">{level.level}</p>
-                          <h2 className="font-display text-2xl lg:text-3xl font-bold text-white mb-2">{level.name}</h2>
-                          <p className="text-white/80 italic mb-6">{level.tagline}</p>
-                          <div className="flex flex-col gap-2">
-                            <div className="flex items-center gap-2 text-white/80 text-sm">
-                              <span className="w-1.5 h-1.5 rounded-full bg-white/60 flex-shrink-0" />
-                              Duration: {level.duration}
-                            </div>
-                            <div className="flex items-center gap-2 text-white/80 text-sm">
-                              <span className="w-1.5 h-1.5 rounded-full bg-white/60 flex-shrink-0" />
-                              {level.format}
-                            </div>
-                          </div>
+                      <div className="lg:col-span-2 p-5 lg:p-6 flex flex-col" style={{ backgroundColor: level.color }}>
+                        <div className="mb-4 text-center">
+                          <p className="text-white/75 text-xs font-semibold uppercase tracking-widest mb-1">{level.level}</p>
+                          <h2 className="font-display text-2xl lg:text-3xl font-bold text-white">{level.name}</h2>
                         </div>
-                        <Button asChild variant="white" size="sm" className="mt-8 w-fit">
-                          <Link href="/contact">Apply for This Level</Link>
-                        </Button>
+                        <a
+                          href={level.certificate.replace(".webp", "-portrait.webp")}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group relative block flex-1 aspect-[1131/1600] lg:aspect-auto lg:min-h-[560px]"
+                          aria-label={`View the ${level.name} certificate`}
+                        >
+                          <Image
+                            src={level.certificate.replace(".webp", "-portrait.webp")}
+                            alt={`${level.name} certificate`}
+                            fill
+                            sizes="(min-width: 1024px) 480px, 95vw"
+                            className="object-contain drop-shadow-2xl transition-transform duration-300 group-hover:scale-[1.02]"
+                          />
+                        </a>
                       </div>
                       <div className="lg:col-span-3 p-8 lg:p-10">
+                        <div className="mb-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+                          <span className="italic text-[#4A4A4A]">{level.tagline}</span>
+                          <span className="flex items-center gap-2 font-semibold text-[#7C1D2F]">
+                            <Icon className="w-4 h-4" /> {level.duration}
+                          </span>
+                          <span className="text-[#4A4A4A]">{level.format}</span>
+                        </div>
                         <h3 className="font-semibold text-[#1C1C1C] mb-4 text-sm uppercase tracking-widest">What You Will Do</h3>
                         <ul className="grid sm:grid-cols-2 gap-3 mb-8">
                           {level.highlights.map((item) => (
@@ -234,10 +243,32 @@ export default function AcademyPage() {
                           <p className="mb-1 text-xs font-bold uppercase tracking-widest text-[#E8A33D]">🎭 Final Showcase</p>
                           <p className="text-sm leading-relaxed text-white/90">{level.showcase}</p>
                         </div>
-                        <div className="bg-[#FAF6F0] rounded-xl p-4 border border-[#E2D8CC]">
-                          <p className="text-sm font-semibold text-[#7C1D2F] mb-1">Programme Outcome</p>
-                          <p className="text-sm text-[#4A4A4A] leading-relaxed">{level.outcome}</p>
+                        <div className="bg-[#FAF6F0] rounded-xl p-4 border border-[#E2D8CC] grid sm:grid-cols-[1fr_220px] gap-4 items-center">
+                          <div>
+                            <p className="text-sm font-semibold text-[#7C1D2F] mb-1">Programme Outcome</p>
+                            <p className="text-sm text-[#4A4A4A] leading-relaxed">{level.outcome}</p>
+                          </div>
+                          <a
+                            href={level.certificate}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group block"
+                            aria-label={`View the ${level.name} certificate`}
+                          >
+                            <Image
+                              src={level.certificate}
+                              alt={`${level.name} certificate — The Dramawale Centre For Performing Arts and Culture`}
+                              width={1600}
+                              height={1131}
+                              sizes="220px"
+                              className="w-full h-auto rounded-md border border-[#E2D8CC] shadow-sm transition-transform duration-300 group-hover:scale-[1.03]"
+                            />
+                            <span className="mt-1.5 block text-center text-xs font-semibold text-[#7C1D2F]">Your certificate →</span>
+                          </a>
                         </div>
+                        <Button asChild size="sm" className="mt-6 w-fit">
+                          <Link href="/contact">Apply for This Level</Link>
+                        </Button>
                       </div>
                     </div>
                   </div>
