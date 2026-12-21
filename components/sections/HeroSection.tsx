@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 /** Curtain panel — pure CSS transform so no layout shift */
@@ -77,7 +77,7 @@ export function HeroSection() {
       </div>
 
       {/* ── Left-side text darkening gradient ── */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1F2340]/90 via-[#1F2340]/70 to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(31,35,64,0.88)_0%,rgba(31,35,64,0.78)_55%,rgba(31,35,64,0.55)_100%)] pointer-events-none" />
       {/* ── Top/bottom vignette ── */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#1A1A1A]/30 via-transparent to-[#1A1A1A]/40 pointer-events-none" />
 
@@ -94,30 +94,36 @@ export function HeroSection() {
 
       {/* ── Content: text on left open space ── */}
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 lg:pt-36 lg:pb-28 w-full">
-        <div className="max-w-2xl">
+        <div className="mx-auto max-w-3xl text-center">
 
-          {/* Eyebrow badge */}
+          {/* Centre logo */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 1.6 }}
-            className="inline-flex items-center gap-2 bg-[#C9A24B]/20 border border-[#C9A24B]/40 text-[#E8A33D] rounded-full px-4 py-1.5 text-sm font-semibold mb-6 backdrop-blur-sm"
+            initial={{ opacity: 0, scale: 0.85 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 1.5 }}
+            className="relative mx-auto mb-6 h-48 w-48 sm:h-60 sm:w-60 lg:h-72 lg:w-72 drop-shadow-[0_10px_40px_rgba(232,163,61,0.25)]"
           >
-            <Sparkles className="w-3.5 h-3.5" />
-            India&apos;s Premier Drama Education Platform
+            <Image
+              src="/logo-centre-900.webp"
+              alt="The Dramawale Centre For Performing Arts and Culture — logo"
+              fill
+              priority
+              sizes="(min-width: 1024px) 288px, (min-width: 640px) 240px, 192px"
+              className="object-contain"
+            />
           </motion.div>
 
-          {/* Headline */}
+          {/* Name — two centred rows */}
           <motion.h1
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 1.75 }}
-            className="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-[1.15] tracking-tight mb-6 drop-shadow-lg"
+            className="mb-6 font-display font-bold leading-tight text-white drop-shadow-lg"
           >
-            Drama Education{" "}
-            <span className="text-[#E8A33D] italic">&amp; Acting Courses</span>
-            <br />
-            for Schools Across India
+            <span className="block text-4xl sm:text-5xl lg:text-6xl tracking-tight">The Dramawale</span>
+            <span className="mt-2 block text-xl sm:text-2xl lg:text-3xl tracking-tight text-white">
+              Centre For Performing Arts and Culture
+            </span>
           </motion.h1>
 
           {/* Subheadline */}
@@ -125,7 +131,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 1.9 }}
-            className="text-lg sm:text-xl text-white/80 leading-relaxed mb-10 drop-shadow"
+            className="mx-auto max-w-2xl text-lg sm:text-xl text-white/80 leading-relaxed mb-10 drop-shadow"
           >
             Empowering students with certified acting programmes, equipping educators
             with transformative pedagogy, and partnering with schools to build
@@ -137,7 +143,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 2.05 }}
-            className="flex flex-col sm:flex-row gap-4"
+            className="flex flex-col sm:flex-row justify-center gap-4"
           >
             <Button
               asChild
@@ -163,7 +169,7 @@ export function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 2.2 }}
-            className="flex items-center gap-3 mt-10 flex-wrap"
+            className="flex items-center justify-center gap-3 mt-10 flex-wrap"
           >
             {["Theatre Performance", "Competitions Participations", "3 Certifications"].map((badge) => (
               <span

@@ -42,29 +42,34 @@ export function Navbar() {
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group flex-shrink-0">
-            <div className="relative w-10 h-10 flex-shrink-0">
+            <div className="relative w-11 h-11 flex-shrink-0">
               <Image
-                src="/logo-mask-v2.png"
-                alt="Dramawale — Kathakali mask logo"
+                src="/logo-centre-192.png"
+                alt="The Dramawale Centre For Performing Arts and Culture — logo"
                 fill
                 className="object-contain"
-                sizes="40px"
+                sizes="44px"
                 priority
               />
             </div>
-            <span className="font-display text-xl tracking-tight text-[#FBF6EE] group-hover:text-[#E8A33D] transition-colors duration-200">
-              Dramawale
+            <span className="flex flex-col leading-none">
+              <span className="font-display text-lg tracking-tight text-[#FBF6EE] group-hover:text-[#E8A33D] transition-colors duration-200">
+                The Dramawale
+              </span>
+              <span className="mt-1 font-display text-[11px] sm:text-[12px] tracking-tight text-[#FBF6EE]">
+                Centre For Performing Arts and Culture
+              </span>
             </span>
           </Link>
 
           {/* Desktop nav */}
-          <ul className="hidden lg:flex items-center gap-1">
+          <ul className="hidden xl:flex items-center gap-0.5">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
                   className={cn(
-                    "px-3 py-1.5 rounded-lg text-sm font-medium transition-all duration-200 font-body",
+                    "whitespace-nowrap px-3 py-1.5 rounded-lg text-sm font-medium transition-all duration-200 font-body",
                     pathname === link.href
                       ? "text-[#E8A33D] bg-[#E8A33D]/10 font-semibold"
                       : "text-[#FBF6EE]/80 hover:text-[#E8A33D] hover:bg-[#E8A33D]/8"
@@ -86,7 +91,7 @@ export function Navbar() {
               <Link href="/contact">Get in Touch</Link>
             </Button>
             <button
-              className="lg:hidden p-2 rounded-lg text-[#FBF6EE]/80 hover:text-[#E8A33D] hover:bg-[#E8A33D]/10 transition-colors"
+              className="xl:hidden p-2 rounded-lg text-[#FBF6EE]/80 hover:text-[#E8A33D] hover:bg-[#E8A33D]/10 transition-colors"
               onClick={() => setMenuOpen(!menuOpen)}
               aria-label="Toggle menu"
             >
@@ -98,7 +103,7 @@ export function Navbar() {
 
       {/* Mobile overlay */}
       {menuOpen && (
-        <div className="fixed inset-0 z-40 lg:hidden">
+        <div className="fixed inset-0 z-40 xl:hidden">
           <div
             className="absolute inset-0 bg-black/30 backdrop-blur-sm"
             onClick={() => setMenuOpen(false)}
