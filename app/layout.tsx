@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "school drama programs",
     "acting courses India",
     "drama teacher certification",
-    "NEP aligned curriculum",
+    "practical acting training",
     "performing arts school",
     "Certified Drama Educator",
     "Nukkad Natak competition",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "The Dramawale Centre For Performing Arts and Culture",
     description:
-      "Certified drama education for schools, students, and educators across India.",
+      "Theatre, acting and storytelling in Nashik — practical training, workshops and live stage productions.",
     site: "@dramawale",
     creator: "@dramawale",
     images: [
@@ -132,8 +132,8 @@ const organisationSchema = {
     "Drama Education",
     "Theatre Training",
     "Performing Arts",
-    "NEP Curriculum",
-    "Drama Pedagogy",
+    "Stage Production",
+    "Practical Theatre Training",
     "School Drama Programs",
     "Acting Certification",
   ],

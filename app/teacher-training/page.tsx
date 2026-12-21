@@ -14,7 +14,7 @@ const cdeSchema = {
   "@type": "Course",
   name: "Certified Drama Educator (CDE) Programme",
   description:
-    "India\u2019s most rigorous 6-month professional drama teacher certification. 200+ training hours covering drama pedagogy, facilitation leadership, and NEP-aligned curriculum design. Includes school placement support.",
+    "A 6-month hands-on drama teacher training programme. 200+ hours of practical work: running drama classes, leading workshops and directing a full school production.",
   provider: {
     "@type": "EducationalOrganization",
     name: "Dramawale",
@@ -28,34 +28,34 @@ const cdeSchema = {
   },
   hasCourseInstance: {
     "@type": "CourseInstance",
-    courseMode: ["onsite", "online"],
+    courseMode: "onsite",
     duration: "P6M",
     courseWorkload: "PT200H",
   },
   url: `${BASE_URL}/teacher-training`,
   educationalLevel: "Professional",
   inLanguage: ["en", "hi"],
-  teaches: ["Drama Pedagogy", "Facilitation Leadership", "NEP-aligned Curriculum Design"],
+  teaches: ["Running a Drama Class", "Facilitation Leadership", "Directing School Productions"],
   occupationalCredentialAwarded: "Certified Drama Educator (CDE)",
 };
 
 export const metadata: Metadata = {
   title: "Certified Drama Educator (CDE) Programme \u2014 Teacher Training | Dramawale",
   description:
-    "Become a Certified Drama Educator (CDE) with Dramawale\u2019s 6-month professional teacher training programme. India\u2019s most rigorous drama pedagogy certification \u2014 get listed on our school placement network. Based in Nashik, Maharashtra.",
+    "Become a Certified Drama Educator (CDE) with Dramawale\u2019s 6-month professional teacher training programme. Hands-on, production-based training: run drama classes, lead workshops and direct a full school production. Based in Nashik, Maharashtra.",
   alternates: { canonical: `${BASE_URL}/teacher-training` },
   keywords: [
     "drama teacher training India",
     "Certified Drama Educator",
     "CDE certification",
-    "drama pedagogy course",
+    "hands-on drama teacher training",
     "theatre teacher certification Maharashtra",
-    "drama educator placement",
+    "school production training",
   ],
   openGraph: {
     title: "Certified Drama Educator (CDE) Programme \u2014 Dramawale",
     description:
-      "India\u2019s most rigorous professional drama teacher certification. 6 months, 200+ training hours, 100% placement support.",
+      "Hands-on drama teacher training. 6 months, 200+ practical hours, ending with a full school production.",
     url: `${BASE_URL}/teacher-training`,
     type: "website",
     images: [
@@ -87,17 +87,17 @@ const ELIGIBILITY = [
 ];
 
 const OUTCOMES = [
-  "CDE Certificate — nationally recognised by partner schools",
-  "Listed on Dramawale Educator Placement Network",
-  "Priority access to school placement opportunities",
+  "Dramawale CDE Certificate",
+  "Direct a full school production as your final project",
+  "Opportunities to work on Dramawale productions and collaborations",
   "Ongoing professional development workshops",
-  "Access to Dramawale's script and curriculum library",
+  "Access to Dramawale's script library",
 ];
 
 const MODULES = [
-  { icon: BookOpen, name: "Drama Pedagogy", desc: "Theories of drama education, developmental approaches, and classroom integration strategies across grade levels." },
+  { icon: BookOpen, name: "Running a Drama Class", desc: "Warm-ups, theatre games, improvisation and scene work — practical tools to get every child onto the stage." },
   { icon: Users, name: "Facilitation & Leadership", desc: "Running workshops, managing groups, building ensemble culture, and creating psychologically safe creative spaces." },
-  { icon: Award, name: "Curriculum Design", desc: "Designing NEP-aligned drama syllabi, assessment rubrics, performance frameworks, and annual drama calendars." },
+  { icon: Award, name: "Production Planning", desc: "Choosing the play, casting, rehearsal schedules, sets, costumes and staging an annual day or full production." },
 ];
 
 export default function TeacherTrainingPage() {
@@ -113,7 +113,7 @@ export default function TeacherTrainingPage() {
       <PageHero
         eyebrow="For Educators"
         headline={<>Certified Drama <span className="text-[#E8A33D] italic">Educator Programme</span></>}
-        subheadline="The CDE is India's most rigorous professional certification for drama teachers — equipping educators to inspire, lead, and transform schools through the performing arts."
+        subheadline="Hands-on training for drama teachers — learn to run drama classes, lead workshops and direct full school productions, by doing it."
         imageSrc="/teacher-hero.webp"
         imageAlt="Theatre rehearsal with red curtain — Dramawale teacher training"
         imagePosition="center"
@@ -139,8 +139,8 @@ export default function TeacherTrainingPage() {
             {[
               { value: "6", unit: "Months", label: "Duration" },
               { value: "200+", unit: "Hours", label: "Training" },
-              { value: "100%", unit: "Placement", label: "Support" },
-              { value: "NEP", unit: "Aligned", label: "Curriculum" },
+              { value: "1", unit: "Full", label: "Production" },
+              { value: "100%", unit: "Practical", label: "On the floor" },
             ].map((stat) => (
               <AnimatedSection key={stat.label}>
                 <div className="bg-white border border-[#E2D8CC] rounded-2xl p-6 text-center shadow-sm">

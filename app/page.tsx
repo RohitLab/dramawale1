@@ -3,7 +3,6 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { StatsStrip } from "@/components/sections/StatsStrip";
 import { PillarsSection } from "@/components/sections/PillarsSection";
 import { MissionSection } from "@/components/sections/MissionSection";
-import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
 import { ShowsTeaser } from "@/components/sections/ShowsTeaser";
 import { CtaBand } from "@/components/sections/CtaBand";
 
@@ -58,7 +57,6 @@ export default function HomePage() {
       <PillarsSection />
       <ShowsTeaser />
       <MissionSection />
-      <TestimonialsSection />
       <CtaBand />
     </>
   );

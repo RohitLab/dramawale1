@@ -133,9 +133,8 @@ export function HeroSection() {
             transition={{ duration: 0.65, delay: 1.9 }}
             className="mx-auto max-w-2xl text-lg sm:text-xl text-white/80 leading-relaxed mb-10 drop-shadow"
           >
-            Empowering students with certified acting programmes, equipping educators
-            with transformative pedagogy, and partnering with schools to build
-            India&apos;s most vibrant drama culture — one performance at a time.
+            We train actors, teachers and children on real stages — through workshops,
+            rehearsals and full productions. Here, you learn theatre by doing it.
           </motion.p>
 
           {/* CTAs */}

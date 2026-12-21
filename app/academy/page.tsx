@@ -22,9 +22,9 @@ const courseListSchema = {
         "@type": "Course",
         name: "Foundations of Drama",
         description:
-          "Introduction to theatre history, voice modulation, body language, improvisation, script reading, and Nukkad Natak basics. 3-month weekend programme.",
+          "Voice, body, improvisation, scene work and Nukkad Natak basics, ending in a live showcase on stage. 3-month weekend programme.",
         provider: { "@type": "Organization", name: "Dramawale", sameAs: BASE_URL },
-        hasCourseInstance: { "@type": "CourseInstance", courseMode: ["onsite", "online"], duration: "P3M" },
+        hasCourseInstance: { "@type": "CourseInstance", courseMode: "onsite", duration: "P3M" },
         url: `${BASE_URL}/academy`,
         educationalLevel: "Beginner",
         inLanguage: ["en", "hi"],
@@ -37,7 +37,7 @@ const courseListSchema = {
         "@type": "Course",
         name: "Advanced Acting",
         description:
-          "Stanislavski & method acting, emotional memory, monologue masterclasses, camera acting, and original play development. 6-month intensive programme.",
+          "Stanislavski & method acting, monologues, camera acting and creating an original play, ending in a public performance. 6-month intensive programme.",
         provider: { "@type": "Organization", name: "Dramawale", sameAs: BASE_URL },
         hasCourseInstance: { "@type": "CourseInstance", courseMode: "onsite", duration: "P6M" },
         url: `${BASE_URL}/academy`,
@@ -52,9 +52,9 @@ const courseListSchema = {
         "@type": "Course",
         name: "Actor's Siddhi",
         description:
-          "Classical Indian theatre, directing, drama pedagogy, professional audition preparation, industry mentorship, and capstone production. 12-month blended programme.",
+          "Classical Indian theatre, directing, ensemble leadership and audition preparation, ending in a full-length stage production. 12-month programme.",
         provider: { "@type": "Organization", name: "Dramawale", sameAs: BASE_URL },
-        hasCourseInstance: { "@type": "CourseInstance", courseMode: ["onsite", "online"], duration: "P12M" },
+        hasCourseInstance: { "@type": "CourseInstance", courseMode: "onsite", duration: "P12M" },
         url: `${BASE_URL}/academy`,
         educationalLevel: "Advanced",
         inLanguage: ["en", "hi"],
@@ -66,20 +66,19 @@ const courseListSchema = {
 export const metadata: Metadata = {
   title: "Drama & Acting Certification Courses \u2014 Dramawale Academy",
   description:
-    "Join Dramawale Academy\u2019s three-tier certification programme in Nashik: Foundations of Drama (3 months), Advanced Acting (6 months), and Actor\u2019s Siddhi (12 months). NEP-aligned, industry-ready acting training for students across India.",
+    "Join Dramawale Academy\u2019s three-tier certification programme in Nashik: Foundations of Drama (3 months), Advanced Acting (6 months), and Actor\u2019s Siddhi (12 months). Practical, production-based acting training — every level ends on a live stage.",
   alternates: { canonical: `${BASE_URL}/academy` },
   keywords: [
     "acting courses Nashik",
     "drama certification India",
     "theatre training Maharashtra",
-    "NEP drama curriculum",
     "acting classes for students",
     "Dramawale Academy",
   ],
   openGraph: {
     title: "Drama & Acting Certification Courses \u2014 Dramawale Academy",
     description:
-      "Three-tier certified drama training: Foundations, Advanced Acting, and Actor\u2019s Siddhi. NEP-aligned, industry-ready.",
+      "Three-tier practical drama training: Foundations, Advanced Acting, and Actor\u2019s Siddhi. Every level ends with a live production.",
     url: `${BASE_URL}/academy`,
     type: "website",
     images: [
@@ -109,16 +108,17 @@ const LEVELS = [
     name: "Foundations of Drama",
     tagline: "Where Every Journey Begins",
     duration: "3 Months",
-    format: "Weekends · In-person & Online",
+    format: "Weekends · In-person",
     color: "#C4623A",
     highlights: [
-      "Introduction to theatre history & forms",
+      "Theatre games and warm-ups",
       "Voice modulation and body language",
       "Improvisation and scene work",
-      "Script reading and character analysis",
+      "Script reading and building a character",
       "Public speaking and stage confidence",
       "Nukkad Natak & street theatre basics",
     ],
+    showcase: "A live showcase of scenes and a short nukkad natak before an audience.",
     outcome: "Graduate with a Dramawale Foundation Certificate and the confidence to perform on any stage.",
   },
   {
@@ -134,10 +134,11 @@ const LEVELS = [
       "Emotional memory and sense recall",
       "Monologue and duologue masterclasses",
       "Camera acting and screen presence",
-      "Direction and production fundamentals",
+      "Backstage, sets and production work",
       "Original play development",
     ],
-    outcome: "Earn the Advanced Acting Certification and access our exclusive placement network for schools and productions.",
+    showcase: "Monologues, duologues and an original one-act play, performed in public.",
+    outcome: "Earn the Advanced Acting Certification and the chance to perform in Dramawale productions.",
   },
   {
     icon: Crown,
@@ -145,16 +146,17 @@ const LEVELS = [
     name: "Actor's Siddhi",
     tagline: "Mastery & Mentorship",
     duration: "12 Months",
-    format: "Full Programme · Blended",
+    format: "Full Programme · In-person",
     color: "#7C1D2F",
     highlights: [
       "Classical Indian theatre traditions",
       "Directing and ensemble leadership",
-      "Drama pedagogy for educators",
+      "Directing a full production",
       "Professional audition preparation",
-      "Industry mentorship sessions",
-      "Capstone production showcase",
+      "Mentorship from working theatre artists",
+      "Final full-length stage production",
     ],
+    showcase: "A full-length stage production, rehearsed, staged and performed by the batch.",
     outcome: "Complete Dramawale's highest honour — Actor's Siddhi — and qualify for our Certified Drama Educator (CDE) pathway.",
   },
 ];
@@ -172,7 +174,7 @@ export default function AcademyPage() {
       <PageHero
         eyebrow="Dramawale Academy"
         headline={<>Certification Courses in <span className="text-[#E8A33D] italic">Drama & Acting</span></>}
-        subheadline="Three progressive levels of professional drama training — designed for aspiring actors, confident communicators, and passionate educators. NEP-aligned and industry-recognised."
+        subheadline="Three progressive levels of professional drama training — designed for aspiring actors, confident communicators, and passionate educators. Learn by doing — every level ends with a live stage production."
         imageSrc="/academy-hero.webp"
         imageAlt="Students performing in an ensemble theatre production — Dramawale Academy"
         imagePosition="center"
@@ -219,7 +221,7 @@ export default function AcademyPage() {
                         </Button>
                       </div>
                       <div className="lg:col-span-3 p-8 lg:p-10">
-                        <h3 className="font-semibold text-[#1C1C1C] mb-4 text-sm uppercase tracking-widest">Curriculum Highlights</h3>
+                        <h3 className="font-semibold text-[#1C1C1C] mb-4 text-sm uppercase tracking-widest">What You Will Do</h3>
                         <ul className="grid sm:grid-cols-2 gap-3 mb-8">
                           {level.highlights.map((item) => (
                             <li key={item} className="flex items-start gap-2.5 text-sm text-[#4A4A4A]">
@@ -228,6 +230,10 @@ export default function AcademyPage() {
                             </li>
                           ))}
                         </ul>
+                        <div className="mb-4 rounded-xl bg-[#7C1D2F] p-4 text-white">
+                          <p className="mb-1 text-xs font-bold uppercase tracking-widest text-[#E8A33D]">🎭 Final Showcase</p>
+                          <p className="text-sm leading-relaxed text-white/90">{level.showcase}</p>
+                        </div>
                         <div className="bg-[#FAF6F0] rounded-xl p-4 border border-[#E2D8CC]">
                           <p className="text-sm font-semibold text-[#7C1D2F] mb-1">Programme Outcome</p>
                           <p className="text-sm text-[#4A4A4A] leading-relaxed">{level.outcome}</p>

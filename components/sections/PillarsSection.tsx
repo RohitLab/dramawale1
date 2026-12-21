@@ -62,14 +62,13 @@ export function PillarsSection() {
           transition={{ duration: 0.65 }}
         >
           <p className="text-[#E8A33D] text-sm font-bold uppercase tracking-widest mb-3">
-            Our Framework
+            What We Do
           </p>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[#7A1F2B] mb-4">
             Four Pillars of Theatrical Excellence
           </h2>
           <p className="text-[#4A4A4A] text-lg max-w-2xl mx-auto leading-relaxed">
-            Every dimension of drama education, covered — from stage performance to
-            social transformation.
+            Learn it, watch it, create it — every part of our work ends on a stage.
           </p>
         </motion.div>
 

@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { Heart, Star, Users, BookOpen, ArrowRight, Quote } from "lucide-react";
+import { Heart, Star, Users, BookOpen, ArrowRight } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
   title: "KATHARANG — Drama Fellowship for Underprivileged Children | Dramawale",
   description:
-    "KATHARANG is Dramawale's social impact fellowship bringing theatre, storytelling, and drama to underprivileged and tribal children across India. 500+ children reached, 12 communities served, 8 states covered.",
+    "KATHARANG is Dramawale's social impact fellowship bringing theatre, storytelling, and drama to underprivileged and tribal children through stories, theatre games and community performances.",
   alternates: {
     canonical: "https://www.dramawale.com/katharang",
   },
   keywords: ["drama for underprivileged children", "KATHARANG fellowship", "theatre social impact India", "drama outreach program", "storytelling tribal children", "performing arts NGO India"],
   openGraph: {
     title: "KATHARANG — Drama Fellowship for Underprivileged Children",
-    description: "Bringing theatre, storytelling, and drama to underprivileged children across India. 500+ children reached in 8 states.",
+    description: "Bringing theatre, storytelling and drama to underprivileged and tribal children, ending in a community performance.",
     url: "https://www.dramawale.com/katharang",
     type: "website",
     images: [
@@ -39,25 +39,10 @@ export const metadata: Metadata = {
 };
 
 const IMPACT_STATS = [
-  { value: "500+", label: "Children Reached" },
-  { value: "12", label: "Communities Served" },
-  { value: "30+", label: "Volunteer Educators" },
-  { value: "8", label: "States Covered" },
-];
-
-const TESTIMONIALS = [
-  {
-    name: "Meena Bai",
-    role: "Mother of a KATHARANG participant, Rajasthan",
-    quote:
-      "My daughter used to be so shy she wouldn't look up in class. After six weeks of KATHARANG, she performed on a stage in front of hundreds of people. I cried happy tears.",
-  },
-  {
-    name: "Rakesh Kumar",
-    role: "Village Teacher, Jharkhand",
-    quote:
-      "KATHARANG didn't just teach drama. It taught our children that their stories matter, their voices matter. That is education no textbook can give.",
-  },
+  { value: "📖", label: "Children's stories, performed" },
+  { value: "🎭", label: "Theatre games & improvisation" },
+  { value: "🏡", label: "Rural & tribal communities" },
+  { value: "🎤", label: "Ends in a community performance" },
 ];
 
 export default function KatharangPage() {
@@ -185,40 +170,6 @@ export default function KatharangPage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-20 bg-[#7C1D2F]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AnimatedSection className="text-center mb-12">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
-              Voices from the Field
-            </h2>
-          </AnimatedSection>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {TESTIMONIALS.map((t, i) => (
-              <AnimatedSection key={t.name} delay={i * 0.15}>
-                <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8">
-                  <Quote className="w-8 h-8 text-[#F4C5A0]/50 mb-4" />
-                  <p className="text-white/90 leading-relaxed italic mb-6">
-                    &ldquo;{t.quote}&rdquo;
-                  </p>
-                  <div>
-                    <p className="font-semibold text-white text-sm">{t.name}</p>
-                    <p className="text-white/50 text-xs">{t.role}</p>
-                  </div>
-                </div>
-              </AnimatedSection>
-            ))}
-          </div>
-          <AnimatedSection delay={0.3} className="text-center mt-12">
-            <Button asChild size="lg" variant="white">
-              <Link href="/contact" className="group">
-                Get Involved
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </Link>
-            </Button>
-          </AnimatedSection>
-        </div>
-      </section>
       {/* Internal link: teacher pathway */}
       <section className="py-10 bg-[#FBF6EE] border-t border-[#E2D8CC]" aria-label="Drama educator pathway">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

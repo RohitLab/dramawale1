@@ -57,7 +57,7 @@ export function MissionSection() {
           >
             Drama is not an extracurricular.
             <br />
-            <span className="text-[#E8A33D]">It is education.</span>
+            <span className="text-[#E8A33D]">It is learned on stage.</span>
           </motion.h2>
 
           {/* Body */}
@@ -68,10 +68,9 @@ export function MissionSection() {
             transition={{ duration: 0.65, delay: 0.22 }}
             className="text-white/75 text-lg leading-relaxed mb-10"
           >
-            At Dramawale, we believe the performing arts are foundational to holistic
-            development. We are building India&apos;s most comprehensive performing arts
-            education ecosystem — one that bridges schools, students, educators, and
-            communities through the transformative power of theatre.
+            At The Dramawale, theatre is learned by doing — on the floor, in rehearsal
+            and in front of a live audience. Every class, workshop and programme ends in
+            a performance, because the stage is the best teacher.
           </motion.p>
 
           <motion.div

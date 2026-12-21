@@ -31,7 +31,7 @@ export function CtaBand() {
 
         <AnimatedSection delay={0.1}>
           <p className="text-white/70 text-lg leading-relaxed max-w-2xl mx-auto mb-10">
-            Whether you&apos;re a principal looking to enrich your school&apos;s curriculum,
+            Whether you&apos;re a principal looking to bring theatre to your school&apos;s stage,
             an aspiring actor ready to train seriously, or an educator passionate about
             drama — Dramawale has a place for you.
           </p>

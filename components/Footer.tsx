@@ -40,8 +40,8 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-sm text-white/55 leading-relaxed mb-4">
-              India&apos;s premier drama education platform — empowering students, training
-              educators, and transforming schools through the performing arts.
+              A centre for theatre, acting and storytelling in Nashik — training actors,
+              teachers and children through workshops, rehearsals and live productions.
             </p>
             <p className="text-[#E8A33D] text-xs font-semibold uppercase tracking-widest">
               Drama is the language of the soul.

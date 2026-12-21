@@ -34,4 +34,4 @@ export const CONTACT_INFO = {
   whatsappMessage: "Hi Dramawale! I'd like to know more about your programs.",
 };
 
-export const TRUST_BADGES = ["NEP-Aligned", "Certified Programs", "100+ Schools"];
+export const TRUST_BADGES = ["Practical Training", "Stage Productions", "Real Audiences"];
