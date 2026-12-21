@@ -128,7 +128,7 @@ const PRODUCTIONS: Production[] = [
   },
   {
     title: "Rama Re",
-    image: "/founder/rama-re.webp",
+    image: "/founder/rama-re-prize-2026.webp",
     year: "2026",
     role: "Director",
     credit: "22nd Maharashtra State Children's Drama Competition",
