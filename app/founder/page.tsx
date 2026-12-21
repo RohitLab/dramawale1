@@ -13,7 +13,7 @@ const INSTAGRAM = "https://www.instagram.com/hiddenn_kalakar/";
 export const metadata: Metadata = {
   title: "RG Urvaraj Gaikwad (Urvaraj Rajendra Gaikwad) — Founder, The Dramawale",
   description:
-    "RG Urvaraj Gaikwad (Urvaraj Rajendra Gaikwad) is a theatre artist, writer, director and drama educator with 14 years in theatre, and the founder of The Dramawale.",
+    "RG Urvaraj Gaikwad (Urvaraj Rajendra Gaikwad) is a theatre artist, writer, director and drama educator with 12+ years in theatre, and the founder of The Dramawale.",
   alternates: { canonical: URL },
   keywords: [
     "RG Urvaraj Gaikwad",
@@ -69,7 +69,7 @@ const personSchema = {
   familyName: "Gaikwad",
   jobTitle: "Founder, The Dramawale",
   description:
-    "Theatre artist, writer, director and drama educator with 14 years in theatre; founder of The Dramawale.",
+    "Theatre artist, writer, director and drama educator with 12+ years in theatre; founder of The Dramawale.",
   image: PHOTO,
   url: URL,
   sameAs: [INSTAGRAM],
@@ -261,7 +261,7 @@ export default function FounderPage() {
             <p className="mb-8 max-w-2xl text-lg leading-relaxed text-white/75">
               RG Urvaraj Gaikwad (Urvaraj Rajendra Gaikwad) is a theatre artist, writer, director
               and drama educator, and the founder of The Dramawale. Drawn to the stage since
-              childhood, he brings 14 years of theatre experience to his work.
+              childhood, he brings 12+ years of theatre experience to his work.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" variant="white">

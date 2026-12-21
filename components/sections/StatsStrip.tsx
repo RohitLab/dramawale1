@@ -2,6 +2,8 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
 
 interface StatItem {
   numericValue: number;
@@ -16,23 +18,23 @@ const STATS: StatItem[] = [
   {
     numericValue: 12,
     suffix: "+",
-    label: "Years of Excellence",
-    sublabel: "Crafting theatre experiences since 2014",
+    label: "Years in Theatre",
+    sublabel: "On stage and in classrooms",
     prefix: "",
     icon: "🎭",
   },
   {
     numericValue: 5000,
     suffix: "+",
-    label: "Young Minds Ignited",
-    sublabel: "Students who discovered the stage",
+    label: "Students Taught",
+    sublabel: "Children and young artists trained by our founder",
     prefix: "",
     icon: "✨",
   },
   {
     numericValue: 300,
     suffix: "+",
-    label: "Workshops Delivered",
+    label: "Workshops Led",
     sublabel: "Across classrooms, stages & open spaces",
     prefix: "",
     icon: "🎬",
@@ -105,7 +107,7 @@ export function StatsStrip() {
           transition={{ duration: 0.5 }}
           className="text-center text-[#C9A24B]/70 text-xs font-semibold uppercase tracking-[0.3em] mb-10"
         >
-          Our Impact in Numbers
+          The Founder’s Journey in Numbers
         </motion.p>
 
         {/* 5-column stat grid */}
@@ -145,6 +147,29 @@ export function StatsStrip() {
               </p>
             </motion.div>
           ))}
+        </div>
+
+        {/* Whose work these numbers describe */}
+        <div className="mx-auto mt-12 flex max-w-3xl flex-col items-center gap-4 border-t border-[#C9A24B]/20 pt-8 text-center sm:flex-row sm:text-left">
+          <div className="relative h-14 w-14 flex-shrink-0 overflow-hidden rounded-full border-2 border-[#C9A24B]/60">
+            <Image
+              src="/founder/rg-urvaraj-gaikwad-founder.webp"
+              alt="RG Urvaraj Gaikwad, founder of The Dramawale"
+              fill
+              sizes="56px"
+              className="object-cover object-top"
+            />
+          </div>
+          <p className="flex-1 text-sm leading-relaxed text-white/65">
+            Work led by our founder, <span className="font-semibold text-white">RG Urvaraj Gaikwad</span>, over
+            his years in theatre. The Dramawale Centre carries this work forward from 2026.
+          </p>
+          <Link
+            href="/founder"
+            className="whitespace-nowrap rounded-full border border-[#E8A33D]/60 px-4 py-2 text-sm font-semibold text-[#E8A33D] transition-colors hover:bg-[#E8A33D] hover:text-[#1F2340]"
+          >
+            Meet the Founder →
+          </Link>
         </div>
       </div>
     </section>

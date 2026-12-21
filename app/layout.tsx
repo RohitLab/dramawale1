@@ -126,7 +126,7 @@ const organisationSchema = {
     name: "RG Urvaraj Gaikwad",
     url: "https://www.dramawale.com/founder",
   },
-  foundingDate: "2020",
+  foundingDate: "2026",
   areaServed: "India",
   knowsAbout: [
     "Drama Education",
