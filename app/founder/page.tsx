@@ -59,7 +59,7 @@ const personSchema = {
     "2nd Prize for Direction, 22nd Maharashtra State Children's Drama Competition (2026) — Rama Re",
     "Yuva Kala Gaurav Puraskar 2021, Arts Beats Foundation, Pune",
     "Top 20 in India, RANGMANCHAM Nukkad Natak Competition 2026, DPS Gandhinagar — Main Thik Hu… (director)",
-    "Zee Gaurav 2017 nomination — Handabhar Chandanya (actor & set design)",
+    "Zee Gaurav 2017 nomination for set design — Moon Without Sky (dir. Sachin Shinde)",
     "GOSHTARANG Theatre Fellowship 2018–19, QUEST",
   ],
   subjectOf: [
@@ -142,13 +142,21 @@ const PRODUCTIONS: Production[] = [
     },
   },
   {
+    title: "Moon Without Sky",
+    image: "/founder/moon-without-sky.webp",
+    year: "2017",
+    role: "Set Design",
+    credit: "Written by Prajakt Deshmukh · Directed by Sachin Shinde",
+    highlight: "Zee Gaurav 2017 nomination for set design",
+    detail: "Designed the set (नेपथ्य) for this play — work that earned a Zee Gaurav 2017 nomination for set design.",
+  },
+  {
     title: "Handabhar Chandanya",
-    image: "/founder/handabhar-chandanya-v2.webp",
+    image: "/founder/handabhar-chandanya-v3.webp",
     year: "2017",
     role: "Actor & Set Design",
     credit: "Written by Datta Patil · Directed by Sachin Shinde",
-    highlight: "Zee Gaurav 2017 nomination",
-    detail: "Acted in, and designed the set (नेपथ्य) for, this acclaimed play on drought and water scarcity — staged at Bharat Rang Mahotsav, Delhi. Its script is part of the BA Marathi syllabus at Savitribai Phule Pune University.",
+    detail: "Played a role in, and designed the set (नेपथ्य) for, this acclaimed play on drought and water scarcity — staged at Bharat Rang Mahotsav, Delhi. Its script is part of the BA Marathi syllabus at Savitribai Phule Pune University.",
     press: {
       label: "Mahanagar (Marathi)",
       url: "https://www.mymahanagar.com/maharashtra/nashik/handabhar-chandnya-in-ba-syllabus/101520/",
@@ -223,7 +231,7 @@ const JOURNEY = [
   },
   {
     year: "2017",
-    text: "Nominated for Zee Gaurav 2017 for Handabhar Chandanya (dir. Sachin Shinde).",
+    text: "Nominated for Zee Gaurav 2017 for set design (नेपथ्य) of Moon Without Sky (dir. Sachin Shinde).",
   },
   {
     year: "2018–19",
@@ -327,7 +335,7 @@ export default function FounderPage() {
               Neha Chocksy.
             </p>
             <p className="mb-10 leading-relaxed text-[#4A4A4A]">
-              In 2017, he was nominated for Zee Gaurav for Handabhar Chandanya. In 2018–19, he was
+              In 2017, he was nominated for Zee Gaurav for the set design of Moon Without Sky. In 2018–19, he was
               one of five young theatre artists selected from across Maharashtra for the GOSHTARANG
               residential theatre fellowship, and in 2021 he received the Yuva Kala Gaurav award.
             </p>
