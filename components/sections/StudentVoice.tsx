@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Quote } from "lucide-react";
 
 /**
@@ -86,6 +87,16 @@ export function StudentVoice() {
           </figcaption>
         </div>
         </figure>
+
+        <div className="mt-14 text-center">
+          <p className="mb-4 text-lg text-white/80">Want to be a part of this journey?</p>
+          <Link
+            href="/join"
+            className="inline-flex items-center gap-2 rounded-full bg-[#E8A33D] px-8 py-3.5 font-bold text-[#1F2340] shadow-[0_10px_30px_rgba(232,163,61,0.35)] transition hover:-translate-y-0.5 hover:brightness-105"
+          >
+            🎭 Join The Dramawale Family →
+          </Link>
+        </div>
       </div>
     </section>
   );

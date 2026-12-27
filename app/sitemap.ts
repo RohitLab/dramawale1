@@ -13,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${BASE_URL}/join`,
+      lastModified: new Date("2026-12-27"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/academy`,
       lastModified: new Date("2026-10-26"),
       changeFrequency: "monthly",

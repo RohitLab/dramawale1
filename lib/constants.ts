@@ -17,6 +17,7 @@ export const FOOTER_PLATFORM_LINKS = [
   { label: "KATHARANG", href: "/katharang" },
   { label: "Shows", href: "/shows" },
   { label: "Founder", href: "/founder" },
+  { label: "Join the Team", href: "/join" },
 ];
 
 export const FOOTER_PROGRAM_LINKS = [
