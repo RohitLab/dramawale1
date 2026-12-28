@@ -189,10 +189,10 @@ const PRODUCTIONS: Production[] = [
   },
   {
     title: "Rama Re (रामा रे) — Watch the Play",
-    image: "/founder/rama-re-video-cover.webp",
+    image: "/founder/rama-re-poster.webp",
     video: {
       id: "4_SUKYnEMok",
-      cover: "/founder/rama-re-video-cover.webp",
+      cover: "/founder/rama-re-poster.webp",
       title: "Rama Re — Marathi Balnatya",
     },
     year: "2026",
