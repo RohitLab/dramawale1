@@ -5,7 +5,7 @@ export const JOIN_FORM_URL = "https://forms.gle/Rv9QuhgeeNY2i94F8";
 
 export function JoinFormCta() {
   return (
-    <section className="bg-[#FAF6F0] py-16" aria-label="Join the Dramawale team">
+    <section id="ready-to-join" className="scroll-mt-20 bg-[#FAF6F0] py-16" aria-label="Join the Dramawale team">
       <div className="mx-auto max-w-2xl px-4 text-center sm:px-6">
         <h2 className="mb-3 font-display text-2xl font-bold text-[#1F2340] sm:text-3xl">Ready to Join?</h2>
         <p className="mb-8 text-[#4A4A4A]">
