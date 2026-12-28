@@ -152,7 +152,7 @@ const PRODUCTIONS: Production[] = [
   },
   {
     title: "Handabhar Chandanya",
-    image: "/founder/handabhar-chandanya-v3.webp",
+    image: "/founder/handabhar-chandanya-v4.webp",
     year: "2017",
     role: "Actor & Set Design",
     credit: "Written by Datta Patil · Directed by Sachin Shinde",
