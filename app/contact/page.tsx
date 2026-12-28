@@ -57,9 +57,10 @@ export default function ContactPage() {
         eyebrow="Let's Connect"
         headline={<>Get in Touch <span className="text-[#E8A33D] italic">With Us</span></>}
         subheadline="Whether you're a school, a student, an educator, or a partner — we'd love to hear from you. Drop us a message and we'll get back within 24 hours."
-        imageSrc="/contact-hero.webp"
-        imageAlt="Intimate theatre rehearsal on a blue-lit stage — Dramawale contact"
-        imagePosition="center"
+        imageSrc="/images/contact-group.webp"
+        imageAlt="RG Urvaraj Gaikwad with children after a Dramawale theatre session"
+        imagePosition="center 8%"
+        imageRight
         paddingClass="py-24 lg:py-28"
       />
 

@@ -14,6 +14,8 @@ interface PageHeroProps {
   imagePosition?: string;
   children?: ReactNode;
   paddingClass?: string;
+  /** Place the photo on the right side, fading into a solid panel behind the text. */
+  imageRight?: boolean;
 }
 
 const fadeUp = (delay: number) => ({
@@ -31,12 +33,13 @@ export function PageHero({
   imagePosition = "center",
   children,
   paddingClass = "py-28 lg:py-36",
+  imageRight = false,
 }: PageHeroProps) {
   return (
     <section
       className="relative overflow-hidden"
       style={{
-        backgroundImage: `url(${imageSrc})`,
+        backgroundImage: imageRight ? undefined : `url(${imageSrc})`,
         backgroundSize: "cover",
         backgroundPosition: imagePosition,
         backgroundRepeat: "no-repeat",
@@ -46,8 +49,26 @@ export function PageHero({
       {/* Hidden img for accessibility / SEO — uses next/image for optimisation */}
       <Image src={imageSrc} alt={imageAlt} fill aria-hidden className="sr-only pointer-events-none" sizes="1px" />
 
+      {imageRight && (
+        <div
+          className="absolute inset-y-0 right-0 w-full lg:w-[82%] lg:[mask-image:linear-gradient(to_right,transparent,black_22%)] pointer-events-none"
+          style={{
+            backgroundImage: `url(${imageSrc})`,
+            backgroundSize: "cover",
+            backgroundPosition: imagePosition,
+            backgroundRepeat: "no-repeat",
+          }}
+        />
+      )}
+
       {/* Dark maroon overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#7A1F2B]/85 via-[#7A1F2B]/60 to-[#1F2340]/30 pointer-events-none" />
+      <div
+        className={`absolute inset-0 pointer-events-none bg-gradient-to-r ${
+          imageRight
+            ? "from-[#5A1420]/95 from-10% via-[#7A1F2B]/55 via-45% to-transparent"
+            : "from-[#7A1F2B]/85 via-[#7A1F2B]/60 to-[#1F2340]/30"
+        }`}
+      />
       {/* Top-to-bottom vignette */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#0D0608]/50 via-transparent to-[#0D0608]/30 pointer-events-none" />
 
