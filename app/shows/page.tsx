@@ -5,7 +5,6 @@ import { ArrowRight, CalendarDays, Clock, GraduationCap, MapPin, PlayCircle, Tic
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { ShowGallery } from "@/components/sections/ShowGallery";
-import { YouTubeFacade } from "@/components/media/YouTubeFacade";
 import { SHOWS, type Show } from "@/lib/shows";
 
 const URL = "https://www.dramawale.com/shows";
@@ -124,12 +123,6 @@ export default function ShowsPage() {
                   {show.title}
                 </a>
               ))}
-              <a
-                href="#rama-re"
-                className="rounded-full border border-[#C9A24B]/60 px-5 py-2 text-sm font-semibold text-[#FBF6EE] transition-colors hover:bg-[#C9A24B] hover:text-[#1F2340]"
-              >
-                Rama Re
-              </a>
             </div>
           </AnimatedSection>
         </div>
@@ -272,43 +265,6 @@ export default function ShowsPage() {
           </div>
         </section>
       ))}
-
-      {/* Rama Re — video only */}
-      <section id="rama-re" className="scroll-mt-20 bg-[#FBF6EE] py-20">
-        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <AnimatedSection>
-            <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#E8A33D]">
-              Marathi Children&apos;s Play
-            </p>
-            <h2 className="mb-4 font-display text-4xl font-bold text-[#7A1F2B] sm:text-5xl">
-              Rama Re <span lang="mr">(रामा रे)</span>
-            </h2>
-            <p lang="mr" className="mb-2 text-lg leading-relaxed text-[#4A4A4A]">
-              लहान मुलांनी रंगमंचावर थेट सादर केलेले मराठी बालनाट्य.
-            </p>
-            <p className="mb-8 text-lg leading-relaxed text-[#4A4A4A]">
-              A Marathi children&apos;s play (balnatya), performed live on stage.
-            </p>
-            <div className="overflow-hidden rounded-2xl bg-black shadow-lg">
-              <div className="relative aspect-video">
-                <YouTubeFacade
-                  videoId="4_SUKYnEMok"
-                  cover="/shows/rama-re-video-cover.webp"
-                  title="Rama Re — Marathi Balnatya"
-                />
-              </div>
-              <a
-                href="https://www.youtube.com/watch?v=4_SUKYnEMok"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-[#1F2340] px-4 py-3 text-sm font-semibold text-[#E8A33D] hover:underline"
-              >
-                <PlayCircle className="h-4 w-4" /> Watch on YouTube
-              </a>
-            </div>
-          </AnimatedSection>
-        </div>
-      </section>
 
       {/* CTA */}
       <section className="bg-[#7A1F2B] py-20">

@@ -187,6 +187,19 @@ const PRODUCTIONS: Production[] = [
     detail: "Honoured with the state-level Yuva Kala Gaurav award for his work in theatre.",
     press: { label: "Goshtarang Alumni", url: "https://goshtarang.in/2021/10/28/2018-2019/" },
   },
+  {
+    title: "Rama Re (रामा रे) — Watch the Play",
+    image: "/founder/rama-re-video-cover.webp",
+    video: {
+      id: "4_SUKYnEMok",
+      cover: "/founder/rama-re-video-cover.webp",
+      title: "Rama Re — Marathi Balnatya",
+    },
+    year: "2026",
+    role: "Writer & Director",
+    credit: "Marathi children's play (बालनाट्य)",
+    detail: "Rama Re is a Marathi children's play, performed live on stage by school students, with live singing and music. Press play to watch it here.",
+  },
 ];
 
 const PRESS = [
