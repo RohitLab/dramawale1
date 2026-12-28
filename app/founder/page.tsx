@@ -179,7 +179,7 @@ const PRODUCTIONS: Production[] = [
   },
   {
     title: "Yuva Kala Gaurav",
-    image: "/founder/yuva-kala-gaurav-2021.webp",
+    image: "/founder/yuva-kala-gaurav-2021-v2.webp",
     year: "2021",
     role: "Award",
     credit: "Arts Beats Foundation, Pune · State-level award",
