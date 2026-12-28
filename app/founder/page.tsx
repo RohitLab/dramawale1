@@ -57,7 +57,7 @@ const personSchema = {
   ],
   award: [
     "2nd Prize for Direction, 22nd Maharashtra State Children's Drama Competition (2026) — Rama Re",
-    "Yuva Kala Gaurav Puraskar 2021, Arts Beats Foundation, Pune",
+    "Yuva Kala Gaurav Puraskar 2021, Art Beats Foundation, Pune",
     "Top 20 in India, RANGMANCHAM Nukkad Natak Competition 2026, DPS Gandhinagar — Main Thik Hu… (director)",
     "Zee Gaurav 2017 nomination for set design — Moon Without Sky (dir. Sachin Shinde)",
     "GOSHTARANG Theatre Fellowship 2018–19, QUEST",
@@ -179,10 +179,10 @@ const PRODUCTIONS: Production[] = [
   },
   {
     title: "Yuva Kala Gaurav",
-    image: "/founder/yuva-kala-gaurav-2021-v2.webp",
+    image: "/founder/yuva-kala-gaurav-2021-v3.webp",
     year: "2021",
     role: "Award",
-    credit: "Arts Beats Foundation, Pune · State-level award",
+    credit: "Art Beats Foundation, Pune · State-level award",
     highlight: "Yuva Kala Gaurav Puraskar 2021",
     detail: "Honoured with the state-level Yuva Kala Gaurav award for his work in theatre.",
     press: { label: "Goshtarang Alumni", url: "https://goshtarang.in/2021/10/28/2018-2019/" },
@@ -239,7 +239,7 @@ const JOURNEY = [
   },
   {
     year: "2021",
-    text: "Received the state-level Yuva Kala Gaurav award from Arts Beats Foundation, Pune.",
+    text: "Received the state-level Yuva Kala Gaurav award from Art Beats Foundation, Pune.",
   },
   {
     year: "2026",
