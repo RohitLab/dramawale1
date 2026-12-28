@@ -51,14 +51,17 @@ export default function KatharangPage() {
       {/* Hero */}
       <section className="relative bg-[#1C1C1C] py-24 lg:py-32 overflow-hidden min-h-[560px]">
         {/* Background image */}
-        <Image
-          src="/images/katharang-hero.jpg"
-          alt="Tribal children listening to dramatic storytelling with a big book"
-          fill
-          className="object-cover object-center"
-          priority
-          quality={85}
-        />
+        <div className="absolute inset-y-0 right-0 w-full lg:w-[64%] lg:[mask-image:linear-gradient(to_right,transparent,black_35%)]">
+          <Image
+            src="/images/katharang-workshop.webp"
+            alt="RG Urvaraj Gaikwad leading a storytelling and drama session with children"
+            fill
+            sizes="(min-width: 1024px) 64vw, 100vw"
+            className="object-cover object-[50%_30%]"
+            priority
+            quality={85}
+          />
+        </div>
         {/* Dark gradient overlay for readability */}
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30 pointer-events-none" />
         {/* Extra warm glow accents */}
